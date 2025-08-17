@@ -18,6 +18,9 @@ public class GetAllSpecializeHandler {
     SpecializeELRepository specializeRepository;
     SpecializeUtils specializeUtils;
 
+
+
+
     public PageResponse<SpecializeResponse> execute(QueryBase<SpecializeResponse> queryBase){
         Page<Specialize> page= specializeRepository.findAll(queryBase.getPageable());
         return PageResponse.<SpecializeResponse>builder()

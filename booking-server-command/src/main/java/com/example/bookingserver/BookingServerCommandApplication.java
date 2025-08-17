@@ -45,15 +45,15 @@ public class BookingServerCommandApplication implements ApplicationRunner {
 		if(!userJpaRepository.existsByEmail("bekoo.admin@gmail.com")){
 			CreateUserCommand command = new CreateUserCommand();
 			command.setName("Quản trị hệ thống");
-			command.setCccd("036204018701");
+			command.setCccd("03333333333");
 			command.setEmail("bekoo.admin@gmail.com");
 			command.setPassword("Admin@1234");
 			command.setConfirmPassword("Admin@1234");
-			command.setPhoneNumber("0379715226");
-			command.setProvince("Nam Định");
-			command.setDistrict("Giao Thuỷ");
-			command.setCommune("Giao Long");
-			command.setDob("2004-12-24");
+			command.setPhoneNumber("0383792004");
+			command.setProvince("Đại Xuyên");
+			command.setDistrict("Đại Xuyên");
+			command.setCommune("Đại Xuyên");
+			command.setDob("2004-09-07");
 			command.setGender("Nam");
 			Set<Role> roles = new HashSet<>();
 			roles.add(new Role(ERole.ADMIN));
